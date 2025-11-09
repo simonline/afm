@@ -1,0 +1,15 @@
+# Build artifacts
+afm
+
+# Swift
+.build/
+*.swiftmodule
+*.swiftdoc
+
+# Xcode
+xcuserdata/
+*.xcodeproj/
+*.xcworkspace/
+
+# macOS
+.DS_Store
